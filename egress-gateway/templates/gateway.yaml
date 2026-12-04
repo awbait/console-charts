@@ -52,6 +52,9 @@ data:
   deployment: |
     spec:
       template:
+        metadata:
+          annotations:
+            ovn.kubernetes.io/logical_switch: ovn-default
         spec:
           securityContext:
             seccompProfile:
